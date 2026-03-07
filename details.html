@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="">ENTER YOUR NAME:-</label>
+        <input type="text" placeholder="ENTER NAME" id="name"><br><br>
+         <label for="">ENTER YOUR EMAIL:-</label>
+        <input type="email" placeholder="ENTER EMAIL" id="email"><br><br>
+        <button onclick="abc()">SUBMIT</button>
+    </form>
+    <script>
+        function abc(){
+            var n=document.getElementById("name").value
+             var e=document.getElementById("email").value
+            var na=n
+            var em=e
+            document.write("<h1>"+"EMPLOYEE DEATILS"+"</h1>"+"<p style='color:green'>"+"NAME:-"+na+"<br>"+"EMAIL:-"+em+"</p>")
+        }
+    </script>
+</body>
+</html>
